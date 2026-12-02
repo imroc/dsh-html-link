@@ -1,0 +1,53 @@
+{
+  "name": "dsh-html-link",
+  "version": "0.1.0",
+  "description": "Clickable HTML links inside DeepSeek Harness replies: a `dsh-html:<path>` destination is rewritten to an authenticated same-origin route and opens in a real browser tab, on whatever address the Web UI was reached through.",
+  "license": "MIT",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "check": "node --check lib/index.js && node --check lib/client.js",
+    "test": "node --test test/"
+  },
+  "dsh": {
+    "engines": {
+      "dsh": ">=0.2.0"
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  },
+  "author": "roc <i@roc.im>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imroc/dsh-html-link.git"
+  },
+  "homepage": "https://github.com/imroc/dsh-html-link#readme",
+  "bugs": {
+    "url": "https://github.com/imroc/dsh-html-link/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "html",
+    "preview",
+    "new-tab",
+    "markdown-link"
+  ]
+}
