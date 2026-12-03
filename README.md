@@ -22,7 +22,13 @@ DSH 的 Markdown 渲染器只保留**绝对 http(s)** 链接：
 
 ## 安装
 
-从 GitHub 安装（推荐）：
+从 npm 安装（推荐）：
+
+```sh
+dsh plugin --profile web add dsh-html-link
+```
+
+从 GitHub 安装：
 
 ```sh
 dsh plugin --profile web add "dsh-html-link@github:imroc/dsh-html-link"

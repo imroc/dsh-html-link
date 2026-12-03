@@ -22,6 +22,12 @@ This plugin closes that gap. A reply writes `dsh-html:<absolute path>`; the clie
 
 ## Install
 
+From npm:
+
+```sh
+dsh plugin --profile web add dsh-html-link
+```
+
 From GitHub:
 
 ```sh
