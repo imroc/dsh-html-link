@@ -1,6 +1,6 @@
 {
   "name": "dsh-html-link",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Clickable HTML links inside DeepSeek Harness replies: a `dsh-html:<path>` destination is rewritten to an authenticated same-origin route and opens in a real browser tab, on whatever address the Web UI was reached through.",
   "license": "MIT",
   "type": "module",
