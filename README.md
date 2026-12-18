@@ -66,7 +66,7 @@ dsh plugin --profile web add "dsh-html-link@link:$HOME/dev/dsh-html-link"
 ## 已知限制
 
 - 文档要**自包含**：相对引用的兄弟文件（如 `figs/a.png`）加载不到，因为路由按单文件寻址。外链 CDN 资产同样会被沙箱挡掉一部分场景。
-- 只处理 HTML。PDF、图片、Office 请继续用 `display_file`。
+- 只处理 HTML，不提供对话内预览：图片用正文 markdown 图片，PDF/Office/交付物用 `present` 交付卡片。
 - 需要一次页面刷新：插件装好后浏览器要重新载入 boot 图。
 
 ## 兼容性

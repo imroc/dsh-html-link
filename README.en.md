@@ -64,7 +64,7 @@ Nothing to configure: the plugin contributes its own convention through the offi
 ## Known limits
 
 - The document must be **self-contained**: sibling files referenced relatively (e.g. `figs/a.png`) do not load, because the route addresses a single file. Some CDN assets are blocked by the sandbox as well.
-- HTML only. For PDF, images and Office documents keep using `display_file`.
+- HTML only; there is no inline conversation preview. Embed images with markdown syntax and use `present` for PDFs, Office documents and other deliverables.
 - One page reload is required after installation to pick up the client half.
 
 ## Compatibility
